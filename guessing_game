@@ -1,0 +1,27 @@
+import java.util.Scanner;
+
+void main() {
+
+    System.out.println("Let start the game");
+    int my_number = (int) (Math.random() * 100);
+    System.out.println(my_number);
+
+
+    Scanner sc = new Scanner(System.in);
+    int guess_number = 0;
+    do {
+        System.out.println("Please guess a number:");
+        guess_number = sc.nextInt();
+        if (my_number == guess_number) {
+            System.out.println("YEAHH!!! Your GUESS is correct.");
+            break;
+        } else if (guess_number < my_number) {
+            System.out.println("Think harder");
+        } else {
+            System.out.println("Think softer");
+        }
+    } while(guess_number >= 0);
+
+    System.out.print("my number was:");
+    System.out.println(my_number);
+}
